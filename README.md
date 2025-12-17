@@ -1,16 +1,30 @@
-## Hi there 👋
+## 👋 About Me
 
-<!--
-**Dikshant1234567/Dikshant1234567** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hi there 👋  
+Nice meeting you, I'm **Dikshant Naudiyal**
 
-Here are some ideas to get you started:
+🎓 MCA student at Graphic Era Hill University  
+💻 Aspiring Software Development Engineer (SDE)  
+🌱 Working with React, Next.js, Node.js  
+🚀 Actively looking for SDE Internship opportunities
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠 Tech Stack
+- JavaScript | TypeScript
+- React | Next.js
+- Node.js | Express
+- MongoDB | MySQL
+- C | C++
+- Python
+- Git & GitHub
+
+---
+
+## 🌐 Connect with Me
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin)](https://www.linkedin.com/in/dikshant-naudiyal-6415b0235/)
+
+---
+
+## 📊 GitHub Stats
+![Dikshant's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dikshant1234567&show_icons=true&theme=dark)
